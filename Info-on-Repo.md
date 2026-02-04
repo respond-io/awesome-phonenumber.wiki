@@ -20,6 +20,6 @@ Since this repo is a fork of the original library, we just stripped it of some w
 # Steps to Update Awesome-Phonenumber on the Respond-io-web
 
 1. Get notified on Slack that **[Awesome-Phonenumber](https://github.com/respond-io/awesome-phonenumber)** needs an update, then decide which flight will include the changes.
-2. In the **[Awesome-Phonenumber](https://github.com/respond-io/awesome-phonenumber)** repository, merge the update to trigger a new release build.
+2. In the **[Awesome-Phonenumber](https://github.com/respond-io/awesome-phonenumber)** repository, merge the new PR to trigger a new release build.
 3. In the **[respond-io-web](https://github.com/respond-io/respond-io-web)** repository, a Dependabot PR will be created once a new package version is detected. Open the PR and change the target branch and merge it.
 4. After merging, run a smoke test to ensure phone number validation is still working as expected.
