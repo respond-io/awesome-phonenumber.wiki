@@ -16,3 +16,10 @@ This repo is responsible for phone number formatting/validation for both FE and 
 # How
 
 Since this repo is a fork of the original library, we just stripped it of some workflows coming from the original author and added some of our own. Currently we have a scheduled workflow that triggers every midnight, fetches the latest details from Google's libphonenumber and builds this project with the newest changes [workflow](https://github.com/respond-io/awesome-phonenumber/blob/master/.github/workflows/fetch_latest_version.yml) the workflow works by comparing the tag from the Google's libphonenumber repo and the version saved in our [version](https://github.com/respond-io/awesome-phonenumber/blob/master/libphonenumber.version) if it detects version mismatch, it sets it to the latest version and rebuilds the code and creates a PR [example](https://github.com/respond-io/awesome-phonenumber/pull/68). Once merged we have a workflow that releases a version. After release each team is responsible for merging the latest version into their own repo.
+
+# Steps to Update Awesome-Phonenumber on the Respond-io-web
+
+1. Get notified on Slack that **[Awesome-Phonenumber](https://github.com/respond-io/awesome-phonenumber)** needs an update, then decide which flight will include the changes.
+2. In the **[Awesome-Phonenumber](https://github.com/respond-io/awesome-phonenumber)** repository, merge the update to trigger a new release build.
+3. In the **[respond-io-web](https://github.com/respond-io/respond-io-web)** repository, a Dependabot PR will be created once a new package version is detected. Open the PR and change the target branch and merge it.
+4. After merging, run a smoke test to ensure phone number validation is still working as expected.
